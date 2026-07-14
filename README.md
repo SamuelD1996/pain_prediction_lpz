@@ -30,7 +30,7 @@ Each modelling notebook (1-4) covers hyperparameter tuning via nested cross-vali
 
 ## Data
 
-This project uses data from the **National Prevalence Measurement of Quality of Care (LPZ | Landelijke Prevalentiemeting Zorgkwaliteit)**, coordinated by the Living Lab in Ageing and Long-Term Care, Maastricht University. LPZ data are **not publicly available**; access is subject to a data use agreement with the LPZ consortium. See [lpz-um.eu](https://nl.lpz-um.eu/nl) for access conditions.
+This project uses data from the **National Prevalence Measurement of Quality of Care (LPZ | Landelijke Prevalentiemeting Zorgkwaliteit)**, coordinated by the Living Lab in Ageing and Long-Term Care, Maastricht University. LPZ data are **not publicly available**; access is subject to a data use agreement with the Living lab of ageing and long-term care. Contact the corresponding author for more information.
 
 The final analytic sample comprised 18,773 nursing home residents (2016–2025), with pain present in 36.1%. Sample sizes and inclusion/exclusion criteria are detailed in the manuscript.
 
@@ -52,7 +52,7 @@ Run the notebooks in order:
 jupyter notebook 0_data_prep.ipynb
 ```
 
-1. `0_data_prep.ipynb` must be run first — it produces the cleaned/split dataset used by all four modelling notebooks.
+1. `0_data_prep.ipynb` must be run first, it produces the cleaned/split dataset used by all four modelling notebooks.
 2. Notebooks `1`–`4` can then be run independently in any order; each trains and evaluates one model.
 
 ## Results summary
